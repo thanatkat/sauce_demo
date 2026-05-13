@@ -1,0 +1,6 @@
+[ 'backpack', 'flashlight', 't-shirt' ]
+[ 'backpack', 'flashlight', 't-shirt' ]
+[ 'backpack', 'flashlight', 't-shirt' ]
+[ 'backpack', 'flashlight', 't-shirt' ]
+[ 'backpack', 'flashlight', 't-shirt' ]
+[ 'backpack', 'flashlight', 't-shirt' ]

@@ -1,0 +1,18 @@
+[ 'backpack', 'flashlight', 't-shirt' ]
+sauce labs backpack
+true
+[ 'backpack', 'flashlight', 't-shirt' ]
+sauce labs bike light
+false
+[ 'backpack', 'flashlight', 't-shirt' ]
+sauce labs bolt t-shirt
+true
+[ 'backpack', 'flashlight', 't-shirt' ]
+sauce labs fleece jacket
+false
+[ 'backpack', 'flashlight', 't-shirt' ]
+sauce labs onesie
+false
+[ 'backpack', 'flashlight', 't-shirt' ]
+test.allthethings() t-shirt (red)
+true

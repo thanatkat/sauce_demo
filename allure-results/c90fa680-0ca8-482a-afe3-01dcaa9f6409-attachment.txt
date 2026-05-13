@@ -1,0 +1,4 @@
+[ 'flashlight', 't-shirt' ]
+sauce labs bolt t-shirt
+[ 'flashlight', 't-shirt' ]
+test.allthethings() t-shirt (red)

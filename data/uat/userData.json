@@ -1,0 +1,19 @@
+{
+  "login": {
+    "username": "standard_user",
+    "password": "secret_sauce"
+  },
+  "checkout": {
+    "firstname": "testfirst",
+    "lastname": "testlast",
+    "postalcode": "11111"
+  },
+    "products": {
+      "productAdd": ["Backpack","Flashlight","T-Shirt"],
+      "productTshirt": "T-Shirt",
+      "productFlashlight": "Flashlight",
+      "productBackpack": "Backpack",
+      "productRemove": "Backpack",
+      "productFinal": ["Flashlight","T-Shirt"]
+    }
+}
